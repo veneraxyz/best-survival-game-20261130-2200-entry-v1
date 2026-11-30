@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Emberwild — Survive the Hollow</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<style>
+  html, body { margin: 0; padding: 0; background: #10140f; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; font-family: Georgia, 'Times New Roman', serif; }
+  #wrap { text-align: center; }
+  canvas {
+    display: block; width: 960px; height: 600px; max-width: 96vw; max-height: 86vh;
+    border: 3px solid #3a2f22; border-radius: 8px; background: #1d2b1a;
+    box-shadow: 0 0 60px rgba(0, 0, 0, 0.8); cursor: crosshair; image-rendering: auto;
+  }
+  #hint { color: #b9a888; font-size: 13px; letter-spacing: 0.4px; margin: 10px 0 0; }
+  #hint b { color: #e8d9a8; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="960" height="600"></canvas>
+  <p id="hint"><b>WASD / arrows</b> move &nbsp;·&nbsp; <b>click</b> gather &amp; fight &nbsp;·&nbsp; <b>Q</b> eat berry &nbsp;·&nbsp; <b>1</b> campfire &nbsp;·&nbsp; <b>2</b> tent &nbsp;·&nbsp; <b>M</b> mute</p>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
